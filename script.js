@@ -2063,6 +2063,28 @@ let items = [
     service: "Boosty",
     isDrop: true,
   },
+  {
+    title: "Облачно, возможны осадки в виде фрикаделек",
+    type: "movie",
+    rating: 5,
+    duration: "",
+    image: "",
+    review: "",
+    watchUrl: "https://boosty.to/mooniverse/posts/62c02e7f-6b3f-45c1-b046-3a9aff750880?share=post_link",
+    service: "Boosty",
+    isDrop: false,
+  },
+  {
+    title: "Баллады семи морей",
+    type: "serial",
+    rating: 1,
+    duration: "",
+    image: "https://i.ytimg.com/vi/0VqXPK1vKxE/maxresdefault.jpg",
+    review: "",
+    watchUrl: "https://boosty.to/mooniverse/posts/204226ef-a94c-40b6-8f5f-93b32c6cc4be?share=post_link",
+    service: "Увы",
+    isDrop: true,
+  },
 ];
 
 const AUTO_METADATA = {
