@@ -2108,7 +2108,7 @@ let items = [
     isDrop: false,
   },
   {
-    title: "Курьер\" (1986)",
+    title: "Курьер (1986)",
     type: "movie",
     rating: 2,
     duration: "",
