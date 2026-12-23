@@ -2136,7 +2136,7 @@ let items = [
     duration: "",
     image: "",
     review: "",
-    watchUrl: "Город Героев",
+    watchUrl: "https://boosty.to/mooniverse/posts/af889523-3e49-497f-8688-efadb05de9ea",
     service: "Boosty",
     isDrop: false,
   },
