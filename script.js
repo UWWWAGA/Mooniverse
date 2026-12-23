@@ -2118,6 +2118,28 @@ let items = [
     service: "Boosty",
     isDrop: false,
   },
+  {
+    title: "Обитель зла (2026)",
+    type: "movie",
+    rating: 4,
+    duration: "",
+    image: "",
+    review: "",
+    watchUrl: "https://boosty.to/mooniverse/posts/6eb27e72-ac1a-4348-8515-b083b13be977",
+    service: "Boosty",
+    isDrop: false,
+  },
+  {
+    title: "Город Героев",
+    type: "movie",
+    rating: 4,
+    duration: "",
+    image: "",
+    review: "",
+    watchUrl: "Город Героев",
+    service: "Boosty",
+    isDrop: false,
+  },
 ];
 
 const AUTO_METADATA = {
